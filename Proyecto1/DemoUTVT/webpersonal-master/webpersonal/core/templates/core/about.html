@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Acerca de{% endblock %}
+
+{% block background %}{% load static %}{% static 'core/img/fondo.jpg' %}{% endblock %}
+
+{% block headers %}
+<h1>Acerca de</h1>
+<span class="subheading">Biografía</span>
+{% endblock %}
+
+{% block content %}
+<div class="row"> 
+    <div class="col-lg-3 col-md-4 offset-lg-1">
+        <img class="img-fluid avatar" src="{% static 'core/img/avatar.jpg' %}" alt="">
+    </div>
+    <div class="col-lg-7 col-md-8">
+        <h2 class="section-heading">Jaime Díaz</h2>   
+        <p>Nacido en Toluca (2005) y actual estudiante de UTVT</p>
+        <p>Estoy cursando el 7 cuatrimestre de mi carrera (Ingenieria en Desarrollo y Gestión de Software)</p>
+    </div>
+</div>
+{% endblock %}
